@@ -11,7 +11,7 @@ The project demonstrates foundational computational neuroscience concepts by sim
 - **ISI Histogram Analysis**: Calculated and visualized Inter-Spike Intervals (ISI) to distinguish between firing patterns (e.g., identifying single-peak vs. multi-peak distributions).
 - **Synthetic Neuron Classification**: Created a custom noisy neuron model and successfully classified it based on its resulting ISI distribution.
 
-## Exploratory Data Analysis (EDA) & Wrangling
+### 2. Exploratory Data Analysis (EDA) & Wrangling
 - Analyzed a real-world laptop pricing dataset to practice core data science workflows.
 - Grouped and aggregated data to find median prices by company and OS family.
 - Identified and evaluated outliers across different RAM categories using boxplots.
